@@ -38,7 +38,7 @@
 #
 # INPUT:
 # --------------------------------------------------------------------------------
-# X       Matrix to calculate the distance inside
+# X       N x D matrix with one D-dimensional point per row
 # --------------------------------------------------------------------------------
 #
 # OUTPUT:

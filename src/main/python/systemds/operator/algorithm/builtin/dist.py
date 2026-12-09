@@ -49,7 +49,7 @@ def dist(X: Matrix):
     
     
     
-    :param X: Matrix to calculate the distance inside
+    :param X: N x D matrix with one D-dimensional point per row
     :return: Euclidean distance matrix
     """
 
