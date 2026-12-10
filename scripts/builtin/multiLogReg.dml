@@ -26,8 +26,8 @@
 #
 # INPUT:
 # ---------------------------------------------------------------------------------------
-# X        Location to read the matrix of feature vectors
-# Y        Location to read the matrix with category labels
+# X        Matrix of feature vectors
+# Y        Matrix of category labels corresponding to the rows of X
 # icpt     Intercept presence, shifting and rescaling X columns: 0 = no intercept,
 #          no shifting, no rescaling; 1 = add intercept, but neither shift nor
 #          rescale X; 2 = add intercept, shift & rescale X columns to mean = 0, variance = 1
