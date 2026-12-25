@@ -19,21 +19,21 @@
 #
 #-------------------------------------------------------------
 
-# This function calls the multiLogReg-function in which solves Multinomial
-# Logistic Regression using Trust Region method
+# Removes confidently misclassified examples using multinomial logistic regression.
+# If all labels are identical or the largest label exceeds 2, the inputs are returned unchanged.
 #
 # INPUT:
 # -------------------------------------------------------------------------------------
 # X            matrix of feature vectors
 # Y            matrix with category labels
-# threshold    threshold to clear otherwise return X and Y unmodified
+# threshold    Remove misclassified rows whose predicted class probability exceeds this value.
 # verbose      flag specifying if logging information should be printed
 # -------------------------------------------------------------------------------------
 #
 # OUTPUT:
 # -------------------------------------------------------------------------------------
-# Xout     abstained output X
-# Yout     abstained output Y
+# Xout     Feature rows retained after filtering
+# Yout     Corresponding rows of Y
 # -------------------------------------------------------------------------------------
 
 m_abstain = function(Matrix[Double] X, Matrix[Double] Y, Double threshold, Boolean verbose = FALSE)
